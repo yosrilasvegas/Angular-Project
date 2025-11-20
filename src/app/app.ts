@@ -14,7 +14,7 @@ import { provideHttpClient } from '@angular/common/http';
     MatButtonModule
   ],
   providers: [
-    provideHttpClient()   // <-- REQUIRED FOR HTTP (no HttpClientModule)
+    provideHttpClient()   // <-- REQUIRED FOR HTTP (no HttpClientModul
   ],
   templateUrl: './app.html',
   styleUrls: ['./app.css']
