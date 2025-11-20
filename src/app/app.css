@@ -1,1 +1,5 @@
 .spacer { flex: 1 1 auto; }
+.mat-toolbar {
+  background: transparent !important;
+  box-shadow: none !important;
+}
